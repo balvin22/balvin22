@@ -6,10 +6,10 @@ Trabajo en desarrollo web full stack y en herramientas de datos: APIs, interface
 
 ## 🛠️ Tecnologías
 
-**Backend:** PHP · Laravel · Python · FastAPI · SQLAlchemy
-**Frontend:** JavaScript · TypeScript · React · Angular · Tailwind CSS · Vite
-**Datos:** pandas · Streamlit · Plotly · PostgreSQL · MySQL
-**Herramientas:** Git · Docker · Vercel · Render
+- **Backend:** PHP · Laravel · Python · FastAPI · SQLAlchemy
+- **Frontend:** JavaScript · TypeScript · React · Angular · Tailwind CSS · Vite
+- **Datos:** pandas · Streamlit · Plotly · PostgreSQL · MySQL
+- **Herramientas:** Git · Docker · Vercel · Render
 
 ## 🚀 Proyectos destacados
 

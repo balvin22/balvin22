@@ -1,4 +1,4 @@
-# Hola, soy Sebastián Balvín 👋
+# Hola, soy Sebastián Balvín
 
 Desarrollador de software en Popayán, Colombia. Tecnólogo del SENA en Análisis y Desarrollo de Software y estudiante de Ingeniería de Software y Computación.
 
